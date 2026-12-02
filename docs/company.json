@@ -1,0 +1,13 @@
+{
+  "id": "28039264",
+  "company": "CIEL MED SRL",
+  "brand": null,
+  "status": "activ",
+  "location": [
+    "Brașov"
+  ],
+  "website": [],
+  "career": [],
+  "scraperFile": "https://github.com/peviitor-scrapers/ciel-med-srl-python-scraper/actions/workflows/job-seeker-ro-spider.yml",
+  "lastScraped": "2026-12-02T17:51:47Z"
+}
